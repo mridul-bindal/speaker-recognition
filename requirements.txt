@@ -1,0 +1,10 @@
+# Versions validated with Python 3.14 on Windows (Phase 1).
+speechbrain==1.1.2
+torch==2.15.0
+torchaudio==2.11.1
+numpy==2.5.4
+soundfile==0.14.0
+
+# ONNX export/validation only (PC side; not needed on the phone).
+onnx==1.23.2
+onnxruntime==1.31.1
